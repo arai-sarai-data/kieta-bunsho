@@ -1,0 +1,31 @@
+{
+ "repo": "arai-sarai-data/kieta-bunsho",
+ "title": "消えた行政文書",
+ "title_en": "Vanished Government Documents",
+ "short": "消えた行政文書",
+ "short_en": "Vanished Government Documents",
+ "tagline": "省庁のサイトから、ある日そっと消える資料がある。公開資料の一覧を定期的に記録し、削除・差し替えを見つけます。",
+ "tagline_en": "Documents quietly disappear from ministry websites. We track published files and flag deletions and silent replacements.",
+ "color": "#862e9c",
+ "hashtags": [
+  "行政の透明性",
+  "公文書"
+ ],
+ "langs": [
+  "ja",
+  "en"
+ ],
+ "search": {
+  "placeholder": "府省・文書名で検索",
+  "placeholder_en": "Search"
+ },
+ "about": {
+  "what": "各府省の報道発表・審議会・白書などのページから公開資料（PDF・Excelなど）へのリンクを定期的に記録し、前回あったのに消えたもの、同じURLのまま中身が変わったものを検出します。",
+  "method": "消えた＝前回の記録にあり、今回はリンクもなく、URLにアクセスしても見つからない（404など）。差し替え＝同じURLでファイルの中身（ハッシュ値）が変わった。インターネットアーカイブに保存された版へのリンクを付けます。",
+  "notes": [
+   "サイトの引っ越しや掲載期間の終了による正規の削除がほとんどです。",
+   "記録を始めた時点より前の削除は分かりません。"
+  ]
+ },
+ "contact": "arai-sarai-data@proton.me"
+}
