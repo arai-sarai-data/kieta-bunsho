@@ -13,7 +13,10 @@
  ],
  "langs": [
   "ja",
-  "en"
+  "en",
+  "zh",
+  "ko",
+  "es"
  ],
  "search": {
   "placeholder": "府省・文書名で検索",
@@ -27,5 +30,14 @@
    "記録を始めた時点より前の削除は分かりません。"
   ]
  },
- "contact": "arai-sarai-data@proton.me"
+ "contact": "arai-sarai-data@proton.me",
+ "title_zh": "消失的行政文件",
+ "tagline_zh": "有些资料会在某天悄悄从部委网站上消失。定期记录公开资料，发现删除和替换。",
+ "short_zh": "消失的行政文件",
+ "title_ko": "사라진 행정 문서",
+ "tagline_ko": "어느 날 부처 사이트에서 조용히 사라지는 자료가 있다. 공개 자료를 정기 기록해 삭제・교체를 찾아냅니다.",
+ "short_ko": "사라진 행정 문서",
+ "title_es": "Documentos oficiales desaparecidos",
+ "tagline_es": "Algunos documentos desaparecen discretamente de las webs ministeriales. Los registramos y detectamos borrados y reemplazos.",
+ "short_es": "Documentos oficiales desaparecidos"
 }
